@@ -1,0 +1,14 @@
+{
+  "name": "fretee",
+  "description": "Plugin da Fretee para o Claude: cotação de frete e emissão de etiquetas pela conta do cliente.",
+  "owner": {
+    "name": "Fretee"
+  },
+  "plugins": [
+    {
+      "name": "fretee",
+      "source": "./",
+      "description": "Cote frete e emita etiquetas de envio pela sua conta Fretee, sempre com a sua confirmação antes de gastar saldo."
+    }
+  ]
+}

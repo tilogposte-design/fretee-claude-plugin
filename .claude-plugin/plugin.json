@@ -1,0 +1,14 @@
+{
+  "name": "fretee",
+  "displayName": "Fretee: frete e etiquetas pelo chat",
+  "description": "Cote frete com os preços da sua conta Fretee e emita etiquetas de envio sem sair da conversa. Cada emissão só acontece depois da sua confirmação.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Fretee"
+  },
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://frete.site",
+  "privacyPolicyUrl": "https://frete.site/privacidade.html",
+  "license": "MIT",
+  "keywords": ["frete", "etiqueta", "correios", "envio", "logistica"]
+}
