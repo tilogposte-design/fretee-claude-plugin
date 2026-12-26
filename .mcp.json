@@ -2,7 +2,7 @@
   "mcpServers": {
     "fretee": {
       "type": "http",
-      "url": "https://app.frete.online/mcp"
+      "url": "https://app.fretee.com/mcp"
     }
   }
 }

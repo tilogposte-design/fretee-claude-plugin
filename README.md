@@ -11,7 +11,7 @@ No Claude Code, instale com:
 /plugin install fretee --marketplace tilogposte-design/fretee-claude-plugin
 ```
 
-No Claude (site e celular), adicione o conector pela URL `https://app.frete.online/mcp`.
+No Claude (site e celular), adicione o conector pela URL `https://app.fretee.com/mcp`.
 
 1. Instale o plugin e toque em **Conectar** quando o Claude pedir.
 2. Entre com o seu login da Fretee e toque em **Autorizar**. Não é preciso copiar nenhuma chave.
