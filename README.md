@@ -20,7 +20,7 @@ No Claude (site e celular), adicione o conector pela URL `https://app.fretee.com
 ## O que ele faz
 
 - **Cotar frete:** compara serviços e prazos com os preços da sua conta.
-- **Emitir etiqueta:** só depois de você confirmar no chat, com limite de R$ 150,00 por etiqueta e 20 por dia.
+- **Emitir etiqueta:** só depois de você confirmar no chat, com limite de R$ 150,00 por etiqueta.
 - **Consultar, pagar e acompanhar:** vê o estado da etiqueta, paga uma pendente com o saldo e gera um Pix para colocar saldo.
 
 ## Requisitos

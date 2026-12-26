@@ -19,7 +19,7 @@ Emitir é uma ação com custo. Nunca emita sem uma confirmação explícita da 
 2. A etiqueta sai sempre do endereço cadastrado na conta Fretee. Se a pessoa quiser outra origem, explique que isso é alterado no cadastro da conta.
 3. Mostre um resumo: serviço, preço, prazo, pacote (peso e medidas) e destinatário. Peça para ela responder **CONFIRMAR**.
 4. Só depois do CONFIRMAR chame `emitir_etiqueta`, com `quote_id` da opção escolhida e `preco_maximo` igual ao preço que ela aprovou. Crie uma `referencia` curta e única (por exemplo `PED-` mais um número); ela evita emissão em dobro. Nunca coloque CPF, telefone ou endereço na referência.
-5. Limites do servidor: até R$ 150,00 por etiqueta e 20 etiquetas por dia. Aviso de recebimento não é aceito.
+5. Limite do servidor: até R$ 150,00 por etiqueta. Aviso de recebimento não é aceito.
 
 ## 3. Pagamento e resultado
 
